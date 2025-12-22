@@ -78,7 +78,7 @@ texture = ExtResource("1_qxrlw")
 centered = false
 
 [node name="CT" type="Area2D" parent="."]
-position = Vector2(610, 639)
+position = Vector2(612, 655)
 scale = Vector2(2, 2)
 script = ExtResource("2_3dryh")
 
