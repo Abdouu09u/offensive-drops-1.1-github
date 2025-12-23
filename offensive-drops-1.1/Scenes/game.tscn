@@ -69,7 +69,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfjv2"]
-size = Vector2(47.5, 61)
+size = Vector2(76, 101)
 
 [node name="Game" type="Node2D"]
 
@@ -85,12 +85,14 @@ scale = Vector2(2, 2)
 script = ExtResource("2_3dryh")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CT"]
+position = Vector2(2, -23.5)
+scale = Vector2(1.52, 1.52)
 sprite_frames = SubResource("SpriteFrames_rku1e")
 autoplay = "default"
 frame_progress = 0.2653304
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CT"]
-position = Vector2(-6.75, 1.5)
+position = Vector2(-12, -18.5)
 shape = SubResource("RectangleShape2D_rfjv2")
 
 [node name="Camera2D" type="Camera2D" parent="CT"]
