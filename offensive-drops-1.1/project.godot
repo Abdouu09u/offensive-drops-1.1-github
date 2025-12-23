@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Offensive Drops 1.1"
-run/main_scene="uid://bom5pa0qump3q"
+run/main_scene="uid://cl3hhv282p3s8"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 

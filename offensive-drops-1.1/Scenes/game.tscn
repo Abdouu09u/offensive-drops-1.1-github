@@ -1,8 +1,94 @@
-[gd_scene load_steps=14 format=3 uid="uid://cl3hhv282p3s8"]
+[gd_scene load_steps=17 format=3 uid="uid://cl3hhv282p3s8"]
 
-[ext_resource type="Texture2D" uid="uid://c3s67bi2lrsdm" path="res://Media/Image.jpg" id="1_qxrlw"]
-[ext_resource type="Script" uid="uid://gchtev564pdl" path="res://Scripts/ct.gd" id="2_3dryh"]
-[ext_resource type="Texture2D" uid="uid://b0o63xoverryk" path="res://Media/Run.png" id="2_wrm1d"]
+[ext_resource type="Texture2D" uid="uid://c3s67bi2lrsdm" path="res://Assets/Image.jpg" id="1_qxrlw"]
+[ext_resource type="Script" uid="uid://lsf7meul1owm" path="res://Scripts/ct.gd" id="2_3dryh"]
+[ext_resource type="Texture2D" uid="uid://b0o63xoverryk" path="res://Assets/Run.png" id="2_wrm1d"]
+[ext_resource type="Texture2D" uid="uid://cbj1b3iabs7pr" path="res://Assets/Decoration 32x32.png" id="4_3dryh"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
+texture = ExtResource("4_3dryh")
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+17:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+17:3/0 = 0
+17:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:4/0 = 0
+13:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+17:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:5/0 = 0
+13:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+17:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:6/0 = 0
+1:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:6/0 = 0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:6/0 = 0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:6/0 = 0
+13:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+17:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:7/0 = 0
+13:7/0 = 0
+15:7/0 = 0
+17:7/0 = 0
+17:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/size_in_atlas = Vector2i(2, 1)
+0:1/0 = 0
+2:1/size_in_atlas = Vector2i(2, 1)
+2:1/0 = 0
+4:0/size_in_atlas = Vector2i(2, 2)
+4:0/0 = 0
+6:0/size_in_atlas = Vector2i(2, 2)
+6:0/0 = 0
+8:0/size_in_atlas = Vector2i(2, 2)
+8:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_i6g32"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_wowpa")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3dryh"]
 atlas = ExtResource("2_wrm1d")
@@ -69,36 +155,44 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfjv2"]
-size = Vector2(76, 101)
+size = Vector2(31.75, 57)
 
 [node name="Game" type="Node2D"]
 
 [node name="Background" type="Sprite2D" parent="."]
-position = Vector2(-618, -555)
-scale = Vector2(1.9859376, 1.9208335)
 texture = ExtResource("1_qxrlw")
 centered = false
 
-[node name="CT" type="Area2D" parent="."]
-position = Vector2(612, 655)
-scale = Vector2(2, 2)
+[node name="TileMap" type="TileMap" parent="."]
+scale = Vector2(3.03, 3.03)
+tile_set = SubResource("TileSet_i6g32")
+rendering_quadrant_size = 32
+format = 2
+layer_0/tile_data = PackedInt32Array(851991, 524288, 0, 851969, 524288, 0, 851970, 262144, 0, 851971, 393216, 0, 851990, 262144, 0, 851992, 393216, 0, 917524, 1114112, 7, 851988, 1114112, 4, 786452, 1114112, 4, 720916, 327680, 2, 917508, 1114112, 7, 851972, 1114112, 5, 786436, 1114112, 5, 720900, 65536, 1342177286, 851989, 262144, 0)
+layer_1/name = "Layer1"
+layer_1/tile_data = PackedInt32Array(851989, 393216, 268435456)
+
+[node name="CT" type="CharacterBody2D" parent="."]
+position = Vector2(616, 648)
 script = ExtResource("2_3dryh")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CT"]
-position = Vector2(2, -23.5)
-scale = Vector2(1.52, 1.52)
+position = Vector2(17, -2)
+scale = Vector2(1.6328126, 1.8012505)
 sprite_frames = SubResource("SpriteFrames_rku1e")
 autoplay = "default"
-frame_progress = 0.2653304
+frame = 6
+frame_progress = 0.4715931
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CT"]
-position = Vector2(-12, -18.5)
+position = Vector2(-3, 1)
+scale = Vector2(2, 2)
 shape = SubResource("RectangleShape2D_rfjv2")
 
 [node name="Camera2D" type="Camera2D" parent="CT"]
-position = Vector2(13.5, -100.5)
-limit_left = -400
-limit_top = -400
-limit_right = 1680
-limit_bottom = 1120
+position = Vector2(-12, -164)
+scale = Vector2(2, 2)
+zoom = Vector2(1.585, 1.585)
+limit_left = 0
+limit_right = 1280
 position_smoothing_enabled = true
