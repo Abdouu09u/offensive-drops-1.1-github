@@ -7,7 +7,7 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("D") and position.x < 1250:
 		global_position.x += speed * delta
 		$AnimatedSprite2D.flip_h = false
