@@ -1,9 +1,10 @@
-[gd_scene load_steps=17 format=3 uid="uid://cl3hhv282p3s8"]
+[gd_scene load_steps=27 format=3 uid="uid://cl3hhv282p3s8"]
 
 [ext_resource type="Texture2D" uid="uid://c3s67bi2lrsdm" path="res://Assets/Image.jpg" id="1_qxrlw"]
 [ext_resource type="Script" uid="uid://lsf7meul1owm" path="res://Scripts/ct.gd" id="2_3dryh"]
 [ext_resource type="Texture2D" uid="uid://b0o63xoverryk" path="res://Assets/Run.png" id="2_wrm1d"]
 [ext_resource type="Texture2D" uid="uid://cbj1b3iabs7pr" path="res://Assets/Decoration 32x32.png" id="4_3dryh"]
+[ext_resource type="Texture2D" uid="uid://cyeroptqy64o8" path="res://Assets/Idle.png" id="4_wowpa"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
 texture = ExtResource("4_3dryh")
@@ -129,6 +130,42 @@ texture = ExtResource("4_3dryh")
 physics_layer_0/collision_layer = 3
 sources/0 = SubResource("TileSetAtlasSource_wowpa")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_rku1e"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(0, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rfjv2"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(128, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1phco"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(256, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nb51f"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(384, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nnt18"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(512, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewbju"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(640, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_85qyi"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(768, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iivbl"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(896, 64, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7nbq1"]
+atlas = ExtResource("4_wowpa")
+region = Rect2(1024, 64, 128, 64)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_3dryh"]
 atlas = ExtResource("2_wrm1d")
 region = Rect2(0, 64, 128, 64)
@@ -165,6 +202,38 @@ region = Rect2(896, 64, 128, 64)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_rku1e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rfjv2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1phco")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nb51f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nnt18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewbju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_85qyi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iivbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7nbq1")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_3dryh")
 }, {
 "duration": 1.0,
@@ -189,12 +258,12 @@ animations = [{
 "texture": SubResource("AtlasTexture_o5yvi")
 }],
 "loop": true,
-"name": &"default",
-"speed": 10.0
+"name": &"Run",
+"speed": 15.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfjv2"]
-size = Vector2(31.75, 57)
+size = Vector2(20.5, 57)
 
 [node name="Game" type="Node2D"]
 
@@ -207,9 +276,9 @@ scale = Vector2(3.03, 3.03)
 tile_set = SubResource("TileSet_i6g32")
 rendering_quadrant_size = 32
 format = 2
-layer_0/tile_data = PackedInt32Array(851991, 524288, 0, 851969, 524288, 0, 851970, 262144, 0, 851971, 393216, 0, 851990, 262144, 0, 851992, 393216, 0, 917524, 1114112, 7, 851988, 1114112, 4, 786452, 1114112, 4, 720916, 327680, 2, 917508, 1114112, 7, 851972, 1114112, 5, 786436, 1114112, 5, 720900, 65536, 1342177286, 851989, 262144, 0)
+layer_0/tile_data = PackedInt32Array(851991, 524288, 0, 851969, 524288, 0, 851970, 262144, 0, 851971, 393216, 0, 851990, 262144, 0, 851992, 393216, 0, 851988, 1114112, 4, 786452, 1114112, 4, 720916, 327680, 2, 917508, 1114112, 7, 851972, 1114112, 5, 786436, 1114112, 5, 720900, 65536, 1342177286, 851989, 262144, 0, 917524, 1114112, 7)
 layer_1/name = "Layer1"
-layer_1/tile_data = PackedInt32Array(851989, 393216, 268435456, 917523, 1114112, 5, 851987, 1114112, 5, 786451, 1114112, 5, 720915, 1114112, 5)
+layer_1/tile_data = PackedInt32Array(851989, 393216, 268435456)
 
 [node name="CT" type="CharacterBody2D" parent="."]
 position = Vector2(617, 646)
@@ -219,12 +288,11 @@ script = ExtResource("2_3dryh")
 position = Vector2(17, -2)
 scale = Vector2(1.6328126, 1.8012505)
 sprite_frames = SubResource("SpriteFrames_rku1e")
-autoplay = "default"
-frame = 6
-frame_progress = 0.4715931
+animation = &"Idle"
+autoplay = "Idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CT"]
-position = Vector2(-3, 1)
+position = Vector2(18.5, -2)
 scale = Vector2(2, 2)
 shape = SubResource("RectangleShape2D_rfjv2")
 
