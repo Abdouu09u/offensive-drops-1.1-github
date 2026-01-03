@@ -1,7 +1,7 @@
 extends CharacterBody2D
 var speed = 400
 var animation_delay = 0
-var delay = 5
+var delay = 0.8
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
