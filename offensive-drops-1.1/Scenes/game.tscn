@@ -1,10 +1,11 @@
-[gd_scene load_steps=27 format=3 uid="uid://cl3hhv282p3s8"]
+[gd_scene load_steps=29 format=3 uid="uid://cl3hhv282p3s8"]
 
 [ext_resource type="Texture2D" uid="uid://c3s67bi2lrsdm" path="res://Assets/Image.jpg" id="1_qxrlw"]
 [ext_resource type="Script" uid="uid://lsf7meul1owm" path="res://Scripts/ct.gd" id="2_3dryh"]
 [ext_resource type="Texture2D" uid="uid://b0o63xoverryk" path="res://Assets/Run.png" id="2_wrm1d"]
 [ext_resource type="Texture2D" uid="uid://cbj1b3iabs7pr" path="res://Assets/Decoration 32x32.png" id="4_3dryh"]
 [ext_resource type="Texture2D" uid="uid://cyeroptqy64o8" path="res://Assets/Idle.png" id="4_wowpa"]
+[ext_resource type="Texture2D" uid="uid://dtpyeaaa81uw3" path="res://Assets/Flashbang.png" id="6_i6g32"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
 texture = ExtResource("4_3dryh")
@@ -265,6 +266,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rfjv2"]
 size = Vector2(20.5, 57)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1l0tm"]
+size = Vector2(7, 20)
+
 [node name="Game" type="Node2D"]
 
 [node name="Background" type="Sprite2D" parent="."]
@@ -303,3 +307,13 @@ zoom = Vector2(1.585, 1.585)
 limit_left = 0
 limit_right = 1280
 position_smoothing_enabled = true
+
+[node name="Flashbang" type="RigidBody2D" parent="."]
+position = Vector2(484, 313)
+
+[node name="Sprite2D" type="Sprite2D" parent="Flashbang"]
+texture = ExtResource("6_i6g32")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Flashbang"]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_1l0tm")

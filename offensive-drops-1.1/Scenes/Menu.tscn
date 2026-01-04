@@ -75,7 +75,7 @@ scale = Vector2(1.285, 1.285)
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer2"]
 layout_mode = 2
 
-[node name="Button" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="New Game" type="Button" parent="CenterContainer2/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
@@ -86,7 +86,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
 text = "New Game"
 alignment = 0
 
-[node name="Button2" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="Zneel hosted server" type="Button" parent="CenterContainer2/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
@@ -97,7 +97,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
 text = "Zneel hosted servers"
 alignment = 0
 
-[node name="Button3" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="Options" type="Button" parent="CenterContainer2/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
@@ -108,7 +108,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
 text = "Options"
 alignment = 0
 
-[node name="Button4" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="Quit" type="Button" parent="CenterContainer2/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
@@ -122,4 +122,4 @@ alignment = 0
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_a8aa6")
 
-[connection signal="pressed" from="CenterContainer2/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CenterContainer2/VBoxContainer/New Game" to="." method="_on_button_pressed"]
