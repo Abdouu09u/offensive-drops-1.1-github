@@ -1,15 +1,20 @@
-[gd_scene load_steps=13 format=3 uid="uid://bom5pa0qump3q"]
+[gd_scene load_steps=20 format=3 uid="uid://bom5pa0qump3q"]
 
 [ext_resource type="Script" uid="uid://drd7eomxdf6m0" path="res://Scripts/menu.gd" id="1_3kf3n"]
 [ext_resource type="Texture2D" uid="uid://cij1b0m135oou" path="res://Assets/Menu-background.png" id="2_s2c3o"]
 [ext_resource type="Texture2D" uid="uid://br1df31yi4ly7" path="res://Assets/Cs man logo1.png" id="3_ma218"]
 [ext_resource type="FontFile" uid="uid://bse0j4ym5nceo" path="res://Assets/Fonts/cs_regular.ttf" id="4_idohh"]
+[ext_resource type="AudioStream" uid="uid://c625otroktmt8" path="res://Assets/Sfx/wpn_hudon.wav" id="4_ma218"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wfhf6"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3jcrr"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aobxe"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s2c3o"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ma218"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_idohh"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ab40c"]
 
@@ -17,7 +22,15 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qki4b"]
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wfhf6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aobxe"]
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_byewe"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3jcrr"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aobxe"]
 
 [sub_resource type="Environment" id="Environment_a8aa6"]
 glow_enabled = true
@@ -35,58 +48,66 @@ grow_vertical = 2
 script = ExtResource("1_3kf3n")
 
 [node name="background" type="Sprite2D" parent="."]
-position = Vector2(-148.99998, 0)
-scale = Vector2(2.243909, 2.01)
+position = Vector2(-346.145, 0)
+scale = Vector2(2.6907377, 2.01)
 texture = ExtResource("2_s2c3o")
 centered = false
 
-[node name="Cs man" type="Sprite2D" parent="."]
-position = Vector2(318.00003, 658.00006)
-scale = Vector2(0.13967864, 0.11069553)
+[node name="Hover Sfx" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_ma218")
+volume_db = 1.351
+
+[node name="Offesive Drops logo" type="CenterContainer" parent="."]
+layout_mode = 0
+offset_left = -17.0
+offset_top = 684.0
+offset_right = 503.0
+offset_bottom = 714.0
+scale = Vector2(0.47, 0.47)
+
+[node name="Cs man" type="Sprite2D" parent="Offesive Drops logo"]
+position = Vector2(296.40286, 8.633112)
+scale = Vector2(0.1, 0.079)
 texture = ExtResource("3_ma218")
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
-layout_mode = 0
-offset_top = 654.0
-offset_right = 520.0
-offset_bottom = 684.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Offesive Drops logo"]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CenterContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Offesive Drops logo/VBoxContainer"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 2
 theme_override_fonts/font = ExtResource("4_idohh")
-theme_override_font_sizes/font_size = 60
+theme_override_font_sizes/font_size = 40
 theme_override_styles/focus = SubResource("StyleBoxEmpty_wfhf6")
 text = "Offensive    Drops"
 
-[node name="CenterContainer2" type="CenterContainer" parent="."]
+[node name="Text UI" type="CenterContainer" parent="."]
 layout_mode = 0
-offset_left = 34.5
-offset_top = 475.0
-offset_right = 200.646
-offset_bottom = 579.0
-scale = Vector2(1.285, 1.285)
+offset_left = 27.0
+offset_top = 547.83
+offset_right = 192.876
+offset_bottom = 651.83
+scale = Vector2(0.845, 0.845)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer2"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Text UI"]
 layout_mode = 2
 
-[node name="New Game" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="New Game" type="Button" parent="Text UI/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_s2c3o")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ma218")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_idohh")
 theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ab40c")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_sjh0l")
 theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_qki4b")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wfhf6")
 text = "New Game"
 alignment = 0
 
-[node name="Zneel hosted server" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="Zneel hosted server" type="Button" parent="Text UI/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
@@ -97,7 +118,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
 text = "Zneel hosted servers"
 alignment = 0
 
-[node name="Options" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="Options" type="Button" parent="Text UI/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
@@ -108,18 +129,23 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
 text = "Options"
 alignment = 0
 
-[node name="Quit" type="Button" parent="CenterContainer2/VBoxContainer"]
+[node name="Quit" type="Button" parent="Text UI/VBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxEmpty_3jcrr")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_aobxe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_3jcrr")
 theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_ab40c")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_sjh0l")
 theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_qki4b")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_byewe")
+theme_override_styles/focus = SubResource("StyleBoxTexture_aobxe")
 text = "Quit"
 alignment = 0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_a8aa6")
 
-[connection signal="pressed" from="CenterContainer2/VBoxContainer/New Game" to="." method="_on_button_pressed"]
+[connection signal="mouse_entered" from="Text UI/VBoxContainer/New Game" to="." method="_on_new_game_mouse_entered"]
+[connection signal="pressed" from="Text UI/VBoxContainer/New Game" to="." method="_on_button_pressed"]
+[connection signal="mouse_entered" from="Text UI/VBoxContainer/Zneel hosted server" to="." method="_on_zneel_hosted_server_mouse_entered"]
+[connection signal="mouse_entered" from="Text UI/VBoxContainer/Options" to="." method="_on_options_mouse_entered"]
+[connection signal="mouse_entered" from="Text UI/VBoxContainer/Quit" to="." method="_on_quit_mouse_entered"]
+[connection signal="pressed" from="Text UI/VBoxContainer/Quit" to="." method="_on_quit_pressed"]

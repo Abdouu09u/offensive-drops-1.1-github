@@ -15,3 +15,14 @@ func _process(delta: float) -> void:
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/game.tscn")
+func _on_quit_pressed() -> void:
+	get_tree().quit()
+
+func _on_new_game_mouse_entered() -> void:
+	$"Hover Sfx".play()
+func _on_zneel_hosted_server_mouse_entered() -> void:
+	$"Hover Sfx".play()
+func _on_options_mouse_entered() -> void:
+	$"Hover Sfx".play()
+func _on_quit_mouse_entered() -> void:
+	$"Hover Sfx".play()
